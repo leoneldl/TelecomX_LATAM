@@ -33,3 +33,18 @@ Este proyecto fue desarrollado utilizando las siguientes herramientas:
 
 
 # 📂 Estructura del Proyecto
+
+---
+
+# 🔄 Proceso de Análisis
+
+## 1️⃣ Extracción de Datos
+
+Los datos fueron obtenidos desde una API en formato JSON y convertidos en un DataFrame de Pandas.
+
+```python
+url = "https://raw.githubusercontent.com/ingridcristh/challenge2-data-science-LATAM/main/TelecomX_Data.json"
+
+data = requests.get(url).json()
+
+df = pd.json_normalize(data)
